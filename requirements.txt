@@ -1,0 +1,8 @@
+# requirements.txt
+
+langchain
+langchain_community
+pypdf
+sentence-transformers
+faiss-cpu
+llama-cpp-python
